@@ -1,5 +1,5 @@
 const DEFAULT_SETTINGS = {
-  enabled: false,
+  enabled: true,
   ipFilterEnabled: false,
   allowedGlobalIp: "",
   lastPunchDate: null,

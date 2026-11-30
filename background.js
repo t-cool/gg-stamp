@@ -12,7 +12,7 @@ const IP_CHECK_ENDPOINTS = [
 const IP_CACHE_TTL_MS = 60 * 1000;
 
 const DEFAULT_SETTINGS = {
-  enabled: false,
+  enabled: true,
   ipFilterEnabled: false,
   allowedGlobalIp: "",
   lastPunchDate: null,
